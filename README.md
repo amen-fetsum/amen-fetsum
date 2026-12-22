@@ -19,7 +19,7 @@ I'm continuously developing my programming skills and working toward becoming a 
 - **KIYA LEATHER** — Website development.
 - **Artisan Leather** — Digital showroom, built and deployed.
 - **Lumina Wellness Spa** — Website development, built and deployed.
-- **Alshifa Recovery** — Website development, built and deployed.
+- **aura wellness spa** — Website development, built and deployed.
 - **SandyBiz** — An AI-powered business platform concept.
 - **LIQS/WIPS Lead Research System** — An automation and AI-assisted business research workflow.
 
