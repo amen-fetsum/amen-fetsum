@@ -1,4 +1,4 @@
- Hi, I'm Amen Fetsum 👋
+# Hi, I'm Amen Fetsum 👋
 
 **Web Designer | Frontend Developer | Aspiring Full-Stack Developer**
 
@@ -6,7 +6,7 @@ I'm a web developer from Ethiopia with a passion for building modern, responsive
 
 I'm continuously developing my programming skills and working toward becoming a full-stack developer.
 
-##Technical Skills
+### Technical Skills
 
 - **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS
 - **Programming:** Java (Basic)
@@ -14,7 +14,7 @@ I'm continuously developing my programming skills and working toward becoming a 
 - **Backend Concepts:** Form Functionality, Backend Logic, Data Handling
 - **Development Workflows:** AI-Assisted Development, Prompt Engineering, Bolt
 
- ##Selected Projects
+### Selected Projects
 
 - **KIYA LEATHER** — Website development.
 - **Artisan Leather** — Digital showroom, built and deployed.
@@ -23,7 +23,7 @@ I'm continuously developing my programming skills and working toward becoming a 
 - **SandyBiz** — An AI-powered business platform concept.
 - **LIQS/WIPS Lead Research System** — An automation and AI-assisted business research workflow.
 
- ##Learning & Certifications
+### Learning & Certifications
 
 - 5 Million Ethiopian Coders — Udacity (Completed)
 - AI Fluency — Anthropic Academy (Completed)
@@ -31,11 +31,11 @@ I'm continuously developing my programming skills and working toward becoming a 
 - Full-Stack Development — Coddy Tech (In Progress)
 - Responsive Web Design — freeCodeCamp (In Progress)
 
-##Current Direction
+###  Current Direction
 
 I'm focused on strengthening my frontend development skills, learning backend development, building practical projects, and exploring how AI can improve software development workflows.
 
- ##🤝 Connect With Me
+### 🤝 Connect With Me
 
 - **GitHub:** [@amen-fetsum](https://github.com/amen-fetsum)
 - **Location:** Ethiopia
