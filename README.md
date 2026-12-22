@@ -12,7 +12,7 @@ I'm continuously developing my programming skills and working toward becoming a 
 - **Programming:** Java (Basic)
 - **Web Development:** Responsive Design, Interactive User Interfaces, Website Architecture
 - **Backend Concepts:** Form Functionality, Backend Logic, Data Handling
-- **Development Workflows:** AI-Assisted Development, Prompt Engineering, Bolt
+- **Development Workflows:** AI-Assisted Development, Prompt Engineering, AI
 
 ### Selected Projects
 
